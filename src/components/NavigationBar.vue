@@ -12,7 +12,6 @@
 </header>
 </template>
 <script>
-import { Array } from 'core-js';``
 
 export default {
   name: 'NavigationBar',
